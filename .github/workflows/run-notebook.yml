@@ -16,6 +16,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Install dependencies
+        # Install the notebook research environment.
         run: pip install -r requirements.txt
       - name: Execute notebook
         run: jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=300 --output executed_notebook.ipynb price_to_book_value_strategy.ipynb
