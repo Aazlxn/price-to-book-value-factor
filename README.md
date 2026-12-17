@@ -1,6 +1,6 @@
 # Value Investing: A Price-to-Book Long–Short Portfolio
 
-An independent extension of FNCE 449 coursework at the University of Calgary. I investigate the historical return spread between low- and high-price-to-book US equity portfolios using the public Kenneth R. French Data Library.
+I investigate the historical return spread between low- and high-price-to-book US equity portfolios using the public Kenneth R. French Data Library.
 
 ## Approach
 
@@ -17,4 +17,4 @@ The baseline value-weighted 30/30 portfolio returned -0.25% annualized net mean 
 
 Install the dependencies using `pip install -r requirements.txt`, open `price_to_book_value_strategy.ipynb` in Jupyter, and run all cells. The notebook downloads the two source ZIP files from [the data library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html). Set LOCAL_DATA to a folder containing those ZIP files to run offline.
 
-The source provides pre-formed portfolios, not individual equity holdings. The original stock-level P/B weighting is not recreated; the cost figures are assumptions rather than measured turnover. This is historical quantitative research, not a guarantee of live investment returns.
+The source provides pre-formed portfolios, not individual equity holdings. The analysis uses published portfolio weights rather than constructing a stock-level P/B weighting scheme. The cost figures are assumptions rather than measured turnover. This is historical quantitative research, not a guarantee of live investment returns.
